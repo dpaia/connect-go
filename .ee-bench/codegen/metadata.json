@@ -1,0 +1,68 @@
+{
+  "version": "1.0",
+  "benchmark_type": "codegen",
+  "eval_type": "codegen",
+  "language": "go",
+  "build_system": "go",
+  "go_version": "1.18.0",
+  "test_runner": "gotestsum",
+  "instance_id": "connectrpc__connect-go-201",
+  "base_commit": "cfcee6f539e0055f7f9ffd7482aa5acd1db79474",
+  "expected": {
+    "fail_to_pass": [
+      "github.com/bufbuild/connect-go.TestMarshalStatusError"
+    ],
+    "pass_to_pass": [
+      "github.com/bufbuild/connect-go.ExampleError_Message",
+      "github.com/bufbuild/connect-go.ExampleInterceptor",
+      "github.com/bufbuild/connect-go.ExampleWithInterceptors",
+      "github.com/bufbuild/connect-go.Example_client",
+      "github.com/bufbuild/connect-go.TestBinaryEncodingQuick",
+      "github.com/bufbuild/connect-go.TestClientStreamErrors",
+      "github.com/bufbuild/connect-go.TestCode",
+      "github.com/bufbuild/connect-go.TestCodeOf",
+      "github.com/bufbuild/connect-go.TestEncodeTimeout",
+      "github.com/bufbuild/connect-go.TestEncodeTimeoutQuick",
+      "github.com/bufbuild/connect-go.TestErrorCode",
+      "github.com/bufbuild/connect-go.TestErrorDetails",
+      "github.com/bufbuild/connect-go.TestErrorFormatting",
+      "github.com/bufbuild/connect-go.TestErrorIs",
+      "github.com/bufbuild/connect-go.TestErrorNilUnderlying",
+      "github.com/bufbuild/connect-go.TestGRPCHandlerSender",
+      "github.com/bufbuild/connect-go.TestHandlerStreamErrors",
+      "github.com/bufbuild/connect-go.TestHeaderBasic",
+      "github.com/bufbuild/connect-go.TestHeaderMerge",
+      "github.com/bufbuild/connect-go.TestOnionOrderingEndToEnd",
+      "github.com/bufbuild/connect-go.TestParseProtobufURL",
+      "github.com/bufbuild/connect-go.TestParseTimeout",
+      "github.com/bufbuild/connect-go.TestPercentEncoding",
+      "github.com/bufbuild/connect-go.TestPercentEncodingQuick",
+      "github.com/bufbuild/connect-go.TestServer"
+    ],
+    "fail_to_fail": [],
+    "fail_to_fail_strict": true
+  },
+  "patch": {
+    "test_patterns": [
+      "**/*_test.go"
+    ],
+    "source_patterns": [
+      "**/*.go"
+    ]
+  },
+  "environment": {
+    "project_root": "/app",
+    "resources": {
+      "cpus": 2,
+      "memory_mb": 4096,
+      "storage_mb": 8192
+    },
+    "network_mode": "public",
+    "allowed_hosts": [],
+    "timeouts": {
+      "agent_seconds": 1800,
+      "verifier_seconds": 600,
+      "build_seconds": 1200
+    }
+  }
+}
